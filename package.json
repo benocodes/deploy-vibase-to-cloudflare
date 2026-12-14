@@ -6,7 +6,7 @@
     "deploy": "vibase-server button-install"
   },
   "dependencies": {
-    "@vibase/server-d1": "0.6.1"
+    "@vibase/server-d1": "0.7.1"
   },
   "engines": {
     "node": ">=22"
