@@ -1,12 +1,12 @@
 {
   "name": "vibase",
   "private": true,
-  "description": "Vibase on Cloudflare: the Deploy to Cloudflare template. The deploy script installs the instance.",
+  "description": "Vibase on Cloudflare: the Deploy to Cloudflare template. A push to the production branch runs the deploy script, which makes the instance match this repository.",
   "scripts": {
-    "deploy": "vibase-server button-install"
+    "deploy": "vibase-server deploy"
   },
   "dependencies": {
-    "@vibase/server-d1": "0.8.0"
+    "@vibase/server-d1": "0.9.0"
   },
   "engines": {
     "node": ">=22"
